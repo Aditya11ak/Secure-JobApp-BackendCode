@@ -29,7 +29,3 @@ This project is a **Spring Boot application** that demonstrates how to build a p
 - **AOP**: Spring AOP  
 - **Language**: Java  
 - **Build Tool**: Maven  
-
----
-
-## 📂 Project Structure
